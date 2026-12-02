@@ -1,9 +1,9 @@
 Name:		texlive-context-algorithmic
 Version:	47085
-Release:	2
+Release:	3
 Summary:	Algorithm handling in ConTeXt
 Group:		Publishing
-URL:		https://www.ctan.org/tex-archive/macros/context/contrib/context-algorithmic
+URL:		https://ctan.org/pkg/context-algorithmic
 License:	PD
 Source0:	http://mirrors.ctan.org/systems/texlive/tlnet/archive/context-algorithmic.r%{version}.tar.xz
 BuildArch:	noarch
